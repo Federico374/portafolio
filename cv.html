@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Federico Amato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --sidebar: #f9f8f4;
+      --ink: #171614;
+      --ink-secondary: #5a564f;
+      --ink-muted: #847e74;
+      --accent: #b84424;
+      --border: #ddd8cc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      margin: 0;
+      padding: 2.5rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .cv-toolbar {
+      max-width: 920px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .toolbar-link,
+    .toolbar-btn {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.45rem 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .toolbar-link:hover,
+    .toolbar-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .cv-container {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      max-width: 920px;
+      width: 100%;
+      padding: 3.25rem;
+      display: grid;
+      grid-template-columns: 1.75fr 1fr;
+      gap: 3rem;
+    }
+
+    .header-section {
+      grid-column: 1 / -1;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 2.85rem;
+      font-weight: 500;
+      margin: 0;
+      color: var(--ink);
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--ink-secondary);
+      margin-top: 0.5rem;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .main-content section:first-child h2,
+    .sidebar section:first-child h2 {
+      margin-top: 0;
+    }
+
+    p, ul {
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 1.15rem;
+      margin-bottom: 0;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    .item {
+      margin-bottom: 1.65rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .item-title {
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    .item-date {
+      font-family: 'IBM Plex Mono', monospace;
+      color: var(--ink-muted);
+      font-size: 0.76rem;
+      white-space: nowrap;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .contact-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .sidebar {
+      background: var(--sidebar);
+      border: 1px solid var(--border);
+      padding: 1.65rem;
+      border-radius: 8px;
+      align-self: start;
+    }
+
+    .sidebar strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 1.25rem 1rem;
+      }
+      .cv-container {
+        grid-template-columns: 1fr;
+        padding: 1.75rem;
+        gap: 2rem;
+      }
+      .item-header {
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+      .cv-toolbar {
+        display: none;
+      }
+      .cv-container {
+        border: none;
+        padding: 0;
+        max-width: none;
+        grid-template-columns: 1.75fr 1fr;
+        gap: 2rem;
+      }
+      .sidebar {
+        background: #f8f8f6;
+      }
+      a {
+        border-bottom: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-toolbar">
+    <a href="/" class="toolbar-link">← Volver al portafolio</a>
+    <button type="button" class="toolbar-btn" onclick="window.print()">Imprimir / PDF</button>
+  </div>
+
+  <div class="cv-container">
+    <div class="header-section">
+      <h1>Federico Amato</h1>
+      <div class="subtitle">Desarrollador Web Fullstack Junior · Estudiante de Ingeniería en Sistemas (UTN)</div>
+    </div>
+
+    <div class="main-content">
+      <section>
+        <h2>Perfil Profesional</h2>
+        <p>Estudiante de 2.º año de Ingeniería en Sistemas de Información (UTN) con fuerte orientación al desarrollo de software y resolución lógica de problemas. Integro activamente Inteligencia Artificial para optimizar código y arquitecturas. Busco un entorno donde aplicar mi pensamiento analítico, involucrarme en proyectos reales y aportar soluciones eficientes.</p>
+      </section>
+
+      <section>
+        <h2>Experiencia y Proyectos Destacados</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">E-commerce de Activos Digitales (FDph) — Co-desarrollador Frontend</div>
+            <div class="item-date">Ago 2025 — Actualidad</div>
+          </div>
+          <ul>
+            <li>Diseño y desarrollo de la arquitectura Frontend y UI/UX de la plataforma desde cero.</li>
+            <li>Implementación de lógicas dinámicas utilizando JavaScript, HTML5 y CSS3.</li>
+            <li>Integración continua de Inteligencia Artificial (Gemini, Antigravity) para context engineering, refactorización de componentes y optimización de tiempos de desarrollo.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <div class="item-title">Soporte Técnico IT — Profesional Freelance</div>
+            <div class="item-date">2021 — 2023</div>
+          </div>
+          <ul>
+            <li>Diagnóstico, ensamblado y mantenimiento de hardware.</li>
+            <li>Resolución de incidentes técnicos de software y sistemas operativos (Windows).</li>
+            <li>Trato directo con clientes, priorizando la autogestión y el cumplimiento de plazos de entrega.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="sidebar">
+      <section>
+        <h2>Contacto</h2>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <a href="/#contact">Formulario de contacto</a>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>+54 1163552091</span>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span>Pablo Podestá, Buenos Aires</span>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          <a href="https://www.linkedin.com/in/federico-amato-563928254/" target="_blank" rel="noopener">Federico Amato</a>
+        </div>
+        <div class="contact-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          <a href="https://github.com/Federico374" target="_blank" rel="noopener">Federico374</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Formación Académica</h2>
+        <div class="item">
+          <div class="item-title">Ingeniería en Sistemas de Información</div>
+          <p style="margin-bottom: 0.2rem;">Universidad Tecnológica Nacional (UTN)</p>
+          <div class="item-date">2024 — Actualmente</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Primario y Secundario completo</div>
+          <p style="margin-bottom: 0.2rem;">Instituto Cultural Roca</p>
+          <div class="item-date">2007 — 2023</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Habilidades Técnicas</h2>
+        <ul>
+          <li><strong>Lenguajes:</strong> C#, Java, JavaScript, C++, HTML5, CSS3</li>
+          <li><strong>Frameworks:</strong> .NET 9.0, EF Core, Bootstrap</li>
+          <li><strong>Bases de Datos:</strong> SQL Server, PostgreSQL</li>
+          <li><strong>Herramientas:</strong> Git / GitHub, VSCode</li>
+          <li><strong>Innovación:</strong> IA Prompt Engineering (Modelos LLM)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Idiomas</h2>
+        <ul>
+          <li><strong>Español:</strong> Nativo</li>
+          <li><strong>Inglés:</strong> Intermedio (Lectura técnica avanzada / B1)</li>
+          <li><strong>Alemán:</strong> Básico (A2)</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+</body>
+</html>
