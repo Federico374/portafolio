@@ -141,8 +141,8 @@
                 <span class="tag-with-icon"><img src="/images/Logos/JS.png" alt="JS"> JS</span>
               </div>
               <div class="project-footer-link">
-                <span data-i18n="proj_view_case">Ver capturas y detalles</span>
-                <span aria-hidden="true">→</span>
+                <span class="project-footer-details"><span data-i18n="proj_view_case">Ver capturas y detalles</span> <span aria-hidden="true">→</span></span>
+                <a href="https://fdph.com.ar/" target="_blank" rel="noopener" class="project-direct-link" onclick="event.stopPropagation()" data-i18n="modal_visit_arrow">Visitar Web ↗</a>
               </div>
             </div>
           </article>
@@ -172,23 +172,54 @@
                 <span class="tag-with-icon">Framer Motion</span>
               </div>
               <div class="project-footer-link">
-                <span data-i18n="proj_view_case">Ver capturas y detalles</span>
-                <span aria-hidden="true">→</span>
+                <span class="project-footer-details"><span data-i18n="proj_view_case">Ver capturas y detalles</span> <span aria-hidden="true">→</span></span>
+                <a href="https://tu-marqueria-demo.onrender.com" target="_blank" rel="noopener" class="project-direct-link" onclick="event.stopPropagation()" data-i18n="modal_visit_arrow">Visitar Web ↗</a>
               </div>
             </div>
           </article>
 
-          <!-- Proyectos 3 y 4 -->
+          <!-- Proyecto 3: Consultorio de Kinesiología (Destacado) -->
+          <article class="project-card project-featured reveal" data-tilt data-cursor="EXPLORAR" onclick="openModal('modal-kinesiologia')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('modal-kinesiologia')}">
+            <div class="tilt-sheen" aria-hidden="true"></div>
+            <div class="project-media">
+              <img src="/images/Kinesiologia/inicio.jpg" alt="Consultorio de Kinesiología y Rehabilitación">
+              <span class="media-badge" data-i18n="status_fullstack">Fullstack</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="mono-tag">03 / SALUD · SISTEMA CLÍNICO</span>
+                <span class="mono-date">2026</span>
+              </div>
+              <h3 data-i18n="proj_kine_title">Consultorio de Kinesiología</h3>
+              <p class="project-excerpt" data-i18n="proj_kine_short">
+                Plataforma web clínica con turnos online, portal de pacientes, subida y aprobación de órdenes médicas en 1 clic, paneles independientes para kinesiólogas, notificaciones automáticas por WhatsApp/Email y exportación de agenda .ICS.
+              </p>
+              <div class="tags">
+                <span class="tag-with-icon"><img src="/images/Logos/JS.png" alt="JS"> React 19</span>
+                <span class="tag-with-icon">Node.js</span>
+                <span class="tag-with-icon">Express</span>
+                <span class="tag-with-icon">Tailwind CSS</span>
+                <span class="tag-with-icon">Docker</span>
+                <span class="tag-with-icon">WhatsApp API</span>
+              </div>
+              <div class="project-footer-link">
+                <span class="project-footer-details"><span data-i18n="proj_view_case">Ver capturas y detalles</span> <span aria-hidden="true">→</span></span>
+                <a href="https://consultorio-kinesiologia-demo.onrender.com" target="_blank" rel="noopener" class="project-direct-link" onclick="event.stopPropagation()" data-i18n="modal_visit_arrow">Visitar Web ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyectos 4 y 5 -->
           <div class="projects-secondary-grid">
             <article class="project-card reveal" data-tilt data-cursor="VER" onclick="openModal('modal-visgames')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('modal-visgames')}">
               <div class="tilt-sheen" aria-hidden="true"></div>
               <div class="project-media">
                 <img src="/images/visgames.png" alt="Visgames Platform">
-                <span class="media-badge is-wip" data-i18n="modal_in_dev">En Desarrollo</span>
+                <span class="media-badge" data-i18n="status_live">En producción</span>
               </div>
               <div class="project-body">
                 <div class="project-meta-row">
-                  <span class="mono-tag">03 / GAMING</span>
+                  <span class="mono-tag">04 / GAMING</span>
                   <span class="mono-date">2025</span>
                 </div>
                 <h3>Visgames</h3>
@@ -200,8 +231,8 @@
                   <span class="tag-with-icon"><img src="/images/Logos/CSS.png" alt="CSS"> CSS</span>
                 </div>
                 <div class="project-footer-link">
-                  <span data-i18n="proj_view_details">Ver detalles</span>
-                  <span aria-hidden="true">→</span>
+                  <span class="project-footer-details"><span data-i18n="proj_view_details">Ver detalles</span> <span aria-hidden="true">→</span></span>
+                  <a href="https://federico374.github.io/Visgames-Web/" target="_blank" rel="noopener" class="project-direct-link" onclick="event.stopPropagation()" data-i18n="modal_visit_arrow">Visitar Web ↗</a>
                 </div>
               </div>
             </article>
@@ -214,7 +245,7 @@
               </div>
               <div class="project-body">
                 <div class="project-meta-row">
-                  <span class="mono-tag">04 / RETAIL</span>
+                  <span class="mono-tag">05 / RETAIL</span>
                   <span class="mono-date">2026</span>
                 </div>
                 <h3>KleidungVTG</h3>
@@ -226,8 +257,8 @@
                   <span class="tag-with-icon"><img src="/images/Logos/.NET.png" alt=".NET"> .NET</span>
                 </div>
                 <div class="project-footer-link">
-                  <span data-i18n="proj_view_details">Ver detalles</span>
-                  <span aria-hidden="true">→</span>
+                  <span class="project-footer-details"><span data-i18n="proj_view_details">Ver detalles</span> <span aria-hidden="true">→</span></span>
+                  <a href="https://github.com/Federico374/Mini-pagina-vintage" target="_blank" rel="noopener" class="project-direct-link" onclick="event.stopPropagation()" data-i18n="modal_repo_arrow">Ver Repo ↗</a>
                 </div>
               </div>
             </article>
@@ -472,7 +503,63 @@
             </div>
           </div>
           <div class="modal-actions">
-            <a href="https://github.com/Federico374/tu-marqueria" target="_blank" rel="noopener" class="btn btn-solid" data-i18n="modal_repo">Ver Repositorio</a>
+            <a href="https://tu-marqueria-demo.onrender.com" target="_blank" rel="noopener" class="btn btn-solid" data-i18n="modal_visit">Visitar Web</a>
+            <a href="https://github.com/Federico374/tu-marqueria" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="modal_repo">Ver Repositorio</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-kinesiologia" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-kinesiologia-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag">03 / SALUD · SISTEMA CLÍNICO</span>
+          <h2 id="modal-kinesiologia-title" data-i18n="proj_kine_title">Consultorio de Kinesiología</h2>
+        </div>
+        <button type="button" class="close" onclick="closeModal('modal-kinesiologia')" aria-label="Cerrar">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-gallery" id="kinesiologia-gallery">
+          <div class="main-img-container">
+            <button type="button" class="gallery-nav prev" onclick="changeGalleryImage('kinesiologia-gallery', -1)" aria-label="Anterior">&#10094;</button>
+            <img src="/images/Kinesiologia/inicio.jpg" alt="Consultorio de Kinesiología — Inicio" class="modal-img main-gallery-img" onclick="zoomImg(this, event)">
+            <button type="button" class="gallery-nav next" onclick="changeGalleryImage('kinesiologia-gallery', 1)" aria-label="Siguiente">&#10095;</button>
+          </div>
+          <div class="gallery-thumbnails">
+            <img src="/images/Kinesiologia/inicio.jpg" alt="Consultorio de Kinesiología — Inicio" class="modal-img-small active-thumb" onclick="setGalleryImage('kinesiologia-gallery', 0)">
+            <img src="/images/Kinesiologia/box-rehab.jpg" alt="Consultorio de Kinesiología — Box de Rehabilitación" class="modal-img-small" onclick="setGalleryImage('kinesiologia-gallery', 1)">
+            <img src="/images/Kinesiologia/gimnasio.jpg" alt="Consultorio de Kinesiología — Gimnasio Terapéutico" class="modal-img-small" onclick="setGalleryImage('kinesiologia-gallery', 2)">
+            <img src="/images/Kinesiologia/fachada.jpg" alt="Consultorio de Kinesiología — Consultorio Villa Bosch" class="modal-img-small" onclick="setGalleryImage('kinesiologia-gallery', 3)">
+          </div>
+        </div>
+
+        <div class="modal-desc">
+          <p data-i18n="proj_kine_desc">Plataforma web clínica full-stack desarrollada para un consultorio de kinesiología y rehabilitación en Villa Bosch. Incluye reserva de turnos online, portal privado de pacientes con verificación por email, carga y aprobación de órdenes médicas en 1 clic, paneles administrativos independientes por profesional (horarios, reglas de cancelación y recetas), notificaciones automáticas por WhatsApp (vinculación por QR) y Email, feeds de calendario .ICS y despliegue en Docker.</p>
+          <div class="modal-meta-list">
+            <div>
+              <strong data-i18n="modal_tech">Tecnologías</strong>
+              <div class="tags">
+                <span class="tag-with-icon"><img src="/images/Logos/JS.png" alt="JS"> React 19</span>
+                <span class="tag-with-icon">Vite</span>
+                <span class="tag-with-icon">Tailwind CSS</span>
+                <span class="tag-with-icon">Node.js</span>
+                <span class="tag-with-icon">Express</span>
+                <span class="tag-with-icon">Docker</span>
+                <span class="tag-with-icon">WhatsApp API</span>
+                <span class="tag-with-icon">Nodemailer</span>
+              </div>
+            </div>
+            <div>
+              <strong data-i18n="modal_date">Fecha</strong>
+              <p class="mono-date">2026</p>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <a href="https://consultorio-kinesiologia-demo.onrender.com" target="_blank" rel="noopener" class="btn btn-solid" data-i18n="modal_visit">Visitar Web</a>
+            <a href="https://github.com/Federico374/consultorio-kinesiologia-rehabilitacion" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="modal_repo">Ver Repositorio</a>
           </div>
         </div>
       </div>
@@ -483,7 +570,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <div>
-          <span class="mono-tag">03 / GAMING</span>
+          <span class="mono-tag">04 / GAMING</span>
           <h2 id="modal-visgames-title">Visgames</h2>
         </div>
         <button type="button" class="close" onclick="closeModal('modal-visgames')" aria-label="Cerrar">&times;</button>
@@ -508,8 +595,8 @@
             </div>
           </div>
           <div class="modal-actions">
-            <a href="https://github.com/Federico374" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="modal_repo">Ver Repositorio</a>
-            <span class="badge-wip" data-i18n="modal_in_dev">En Desarrollo</span>
+            <a href="https://federico374.github.io/Visgames-Web/" target="_blank" rel="noopener" class="btn btn-solid" data-i18n="modal_visit">Visitar Web</a>
+            <a href="https://github.com/Federico374/Visgames-Web" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="modal_repo">Ver Repositorio</a>
           </div>
         </div>
       </div>
@@ -520,7 +607,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <div>
-          <span class="mono-tag">04 / RETAIL</span>
+          <span class="mono-tag">05 / RETAIL</span>
           <h2 id="modal-kleidung-title">KleidungVTG</h2>
         </div>
         <button type="button" class="close" onclick="closeModal('modal-kleidung')" aria-label="Cerrar">&times;</button>
@@ -545,7 +632,7 @@
             </div>
           </div>
           <div class="modal-actions">
-            <a href="https://github.com/Federico374" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="modal_repo">Ver Repositorio</a>
+            <a href="https://github.com/Federico374/Mini-pagina-vintage" target="_blank" rel="noopener" class="btn btn-solid" data-i18n="modal_repo">Ver Repositorio</a>
             <span class="badge-wip" data-i18n="modal_in_dev">En Desarrollo</span>
           </div>
         </div>

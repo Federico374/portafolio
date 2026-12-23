@@ -128,8 +128,17 @@ document.addEventListener('keydown', (event) => {
     } else if (activeModalId) {
       window.closeModal(activeModalId);
     }
-  } else if (activeModalId === 'modal-fdph' || activeModalId === 'modal-tumarqueria') {
-    const galleryId = activeModalId === 'modal-fdph' ? 'fdph-gallery' : 'tumarqueria-gallery';
+  } else if (
+    activeModalId === 'modal-fdph' ||
+    activeModalId === 'modal-tumarqueria' ||
+    activeModalId === 'modal-kinesiologia'
+  ) {
+    const galleryMap = {
+      'modal-fdph': 'fdph-gallery',
+      'modal-tumarqueria': 'tumarqueria-gallery',
+      'modal-kinesiologia': 'kinesiologia-gallery',
+    };
+    const galleryId = galleryMap[activeModalId];
     if (event.key === 'ArrowRight') {
       window.changeGalleryImage(galleryId, 1);
     } else if (event.key === 'ArrowLeft') {
